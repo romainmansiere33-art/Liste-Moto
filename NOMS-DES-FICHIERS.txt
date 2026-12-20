@@ -1,0 +1,77 @@
+Nom du fichier à déposer dans ce dossier (format conseillé : JPG, 800 x 600 px)
+
+yamaha-mt-03.jpg	Yamaha MT-03
+yamaha-mt-07.jpg	Yamaha MT-07
+yamaha-yzf-r3.jpg	Yamaha YZF-R3
+kawasaki-z500.jpg	Kawasaki Z500
+kawasaki-z500-se.jpg	Kawasaki Z500 SE
+kawasaki-z650-s.jpg	Kawasaki Z650 S
+kawasaki-ninja-500.jpg	Kawasaki Ninja 500
+kawasaki-ninja-500-se.jpg	Kawasaki Ninja 500 SE
+kawasaki-kle-500.jpg	Kawasaki KLE 500
+kawasaki-kle-500-se.jpg	Kawasaki KLE 500 SE
+kawasaki-eliminator-500.jpg	Kawasaki Eliminator 500
+kawasaki-eliminator-500-se.jpg	Kawasaki Eliminator 500 SE
+kawasaki-w230.jpg	Kawasaki W230
+honda-cb500-hornet.jpg	Honda CB500 Hornet
+honda-cb750-hornet.jpg	Honda CB750 Hornet
+honda-cl500.jpg	Honda CL500
+honda-nx500.jpg	Honda NX500
+honda-cbr500r.jpg	Honda CBR500R
+honda-cmx500-rebel.jpg	Honda CMX500 Rebel
+honda-gb350-s.jpg	Honda GB350 S
+cfmoto-450nk.jpg	CFMoto 450NK
+cfmoto-450sr.jpg	CFMoto 450SR
+cfmoto-450mt.jpg	CFMoto 450MT
+cfmoto-700mt.jpg	CFMoto 700MT
+cfmoto-450cl-c.jpg	CFMoto 450CL-C
+cfmoto-700cl-x-heritage.jpg	CFMoto 700CL-X Heritage
+qj-motor-srk-800-dark.jpg	QJ Motor SRK 800 Dark
+qj-motor-srk-421-rr.jpg	QJ Motor SRK 421 RR
+qj-motor-srk-600-rs.jpg	QJ Motor SRK 600 RS
+qj-motor-srt-450-rx.jpg	QJ Motor SRT 450 RX
+qj-motor-srt-600-sx-touring.jpg	QJ Motor SRT 600 SX Touring
+qj-motor-srt-700-sx-touring.jpg	QJ Motor SRT 700 SX Touring
+qj-motor-srv-600-v2.jpg	QJ Motor SRV 600 V2
+zontes-703-r.jpg	Zontes 703 R
+zontes-703-rr.jpg	Zontes 703 RR
+zontes-703-t.jpg	Zontes 703 T
+zontes-350-t.jpg	Zontes 350 T
+zontes-350-gk.jpg	Zontes 350 GK
+benelli-leoncino-bobber-400.jpg	Benelli Leoncino Bobber 400
+benelli-trk-502-x.jpg	Benelli TRK 502 X
+benelli-trk-702.jpg	Benelli TRK 702
+benelli-trk-702-x.jpg	Benelli TRK 702 X
+ktm-390-duke.jpg	KTM 390 Duke
+ktm-390-adventure-x.jpg	KTM 390 Adventure X
+ktm-390-adventure-r.jpg	KTM 390 Adventure R
+ktm-390-enduro-r.jpg	KTM 390 Enduro R
+ktm-rc-390.jpg	KTM RC 390
+bmw-g-310-r.jpg	BMW G 310 R
+bmw-f-450-gs.jpg	BMW F 450 GS
+bmw-f-450-r.jpg	BMW F 450 R
+bmw-f-450-rr.jpg	BMW F 450 RR
+royal-enfield-hntr-350.jpg	Royal Enfield HNTR 350
+royal-enfield-meteor-350.jpg	Royal Enfield Meteor 350
+royal-enfield-bullet-350.jpg	Royal Enfield Bullet 350
+royal-enfield-classic-350.jpg	Royal Enfield Classic 350
+royal-enfield-goan-classic-350.jpg	Royal Enfield Goan Classic 350
+royal-enfield-guerrilla-450.jpg	Royal Enfield Guerrilla 450
+royal-enfield-himalayan-450.jpg	Royal Enfield Himalayan 450
+royal-enfield-classic-650.jpg	Royal Enfield Classic 650
+royal-enfield-bear-650.jpg	Royal Enfield Bear 650
+royal-enfield-shotgun-650.jpg	Royal Enfield Shotgun 650
+royal-enfield-interceptor-650.jpg	Royal Enfield Interceptor 650
+royal-enfield-continental-gt-650.jpg	Royal Enfield Continental GT 650
+royal-enfield-super-meteor-650.jpg	Royal Enfield Super Meteor 650
+triumph-speed-400.jpg	Triumph Speed 400
+triumph-scrambler-400-x.jpg	Triumph Scrambler 400 X
+triumph-scrambler-400-xc.jpg	Triumph Scrambler 400 XC
+triumph-tracker-400.jpg	Triumph Tracker 400
+triumph-thruxton-400.jpg	Triumph Thruxton 400
+suzuki-gsx-8s.jpg	Suzuki GSX-8S
+suzuki-sv-7gx.jpg	Suzuki SV-7GX
+aprilia-rs-457.jpg	Aprilia RS 457
+aprilia-tuono-457.jpg	Aprilia Tuono 457
+husqvarna-vitpilen-401.jpg	Husqvarna Vitpilen 401
+husqvarna-svartpilen-401.jpg	Husqvarna Svartpilen 401
