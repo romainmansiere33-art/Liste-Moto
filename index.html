@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogue de motos</title>
+<meta name="description" content="Catalogue de motos par catégorie : roadster, trail, sportive et rétro, avec photo et prix neuf.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Catalogue de motos</h1>
+  <p class="sub">Roadster, trail, sportive, rétro : photo et prix neuf de chaque modèle.</p>
+
+  <div class="tabs" id="tabs" role="group" aria-label="Catégorie"></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Rechercher un modèle" aria-label="Rechercher un modèle">
+    <select id="brand" aria-label="Marque"></select>
+    <select id="sort" aria-label="Tri">
+      <option value="brand">Tri : marque</option>
+      <option value="asc">Prix croissant</option>
+      <option value="desc">Prix décroissant</option>
+    </select>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div id="list"></div>
+</main>
+
+<script src="data/motos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

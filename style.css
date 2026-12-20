@@ -1,0 +1,47 @@
+:root{
+  --bg:#e8eaeb; --surface:#f6f7f7; --ink:#1c2024; --muted:#5d666d; --line:#c9cfd3;
+  --roadster:#c2410c; --trail:#3f6b3a; --sportive:#1d4ed8; --retro:#8a6a1f;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    color-scheme:dark;
+    --bg:#16191c; --surface:#1f2428; --ink:#eceff1; --muted:#98a2a9; --line:#343b41;
+    --roadster:#fb923c; --trail:#86c27d; --sportive:#7aa2ff; --retro:#e0b85a;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Barlow,system-ui,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:28px 18px 56px}
+h1{font:700 clamp(2.4rem,9vw,4rem)/.95 "Barlow Condensed",Impact,sans-serif;margin:0 0 6px;letter-spacing:.01em}
+.sub{color:var(--muted);margin:0 0 24px}
+
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px}
+.tab{flex:none;font:600 1.05rem "Barlow Condensed",sans-serif;padding:8px 16px;border:2px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tab:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.tools input,.tools select{font:inherit;padding:9px 12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px}
+.tools input{flex:1 1 180px}
+.count{color:var(--muted);font-size:.95rem;margin:0 0 10px}
+.empty{padding:24px 0;color:var(--muted)}
+
+.group{margin-bottom:34px}
+.group h2{font:700 1.7rem/1 "Barlow Condensed",sans-serif;margin:0 0 10px;padding-left:12px;border-left:6px solid var(--c)}
+.group p.desc{margin:0 0 14px 18px;color:var(--muted);font-size:.95rem}
+.group[data-cat="Roadster"]{--c:var(--roadster)}
+.group[data-cat="Trail"]{--c:var(--trail)}
+.group[data-cat="Sportive"]{--c:var(--sportive)}
+.group[data-cat="Rétro"]{--c:var(--retro)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:8px;overflow:hidden}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--line)}
+.card .body{padding:12px 14px 14px}
+.brand{color:var(--muted);font-size:.9rem;margin:0}
+.name{font:700 1.35rem/1.15 "Barlow Condensed",sans-serif;margin:0 0 6px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.cc{color:var(--muted);font-size:.9rem}
+.price{font:700 1.4rem "Barlow Condensed",sans-serif}
+.price small{font:400 .8rem Barlow,sans-serif;color:var(--muted);margin-right:4px}
+.note{color:var(--muted);font-size:.85rem;margin:6px 0 0}
